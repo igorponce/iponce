@@ -11,6 +11,10 @@ title: Igor Ponce
 {{< index-view-toggle list="List" grid="Grid" label="Post view" >}}
 
 {{% index-list %}}
+## 2026 - December
+
+- <a class="iponce-index-list__main-link" href="/en/2026/12/17/how-to-build-an-international-pilot-career/" title="What I learned while building a career in aviation: flight training, learning English, growing as a professional, and moving forward when the goal feels far away.">How to Build an International Pilot Career from Scratch</a><span class="iponce-index-list__description">What I learned while building a career in aviation: flight training, learning English, growing as a professional, and moving forward when the goal feels far away.</span><span class="iponce-post-tags iponce-post-tags--index-list"><a class="iponce-tag-link" href="/en/tags/pilot-training/">#pilot-training</a><a class="iponce-tag-link" href="/en/tags/airline-career/">#airline-career</a><a class="iponce-tag-link" href="/en/tags/aviation/">#aviation</a></span>
+
 ## 2026 - October
 
 - <a class="iponce-index-list__main-link" href="/en/2026/10/31/what-i-looked-for-when-interviewing-airline-pilots/" title="How to prepare for an airline pilot interview without memorizing answers: consistent study, operational knowledge, and technical fundamentals.">What I Looked for When Interviewing Airline Pilots in Assessments</a><span class="iponce-index-list__description">How to prepare for an airline pilot interview without memorizing answers: consistent study, operational knowledge, and technical fundamentals.</span><span class="iponce-post-tags iponce-post-tags--index-list"><a class="iponce-tag-link" href="/en/tags/airline-career/">#airline-career</a><a class="iponce-tag-link" href="/en/tags/aviation/">#aviation</a><a class="iponce-tag-link" href="/en/tags/airline-operations/">#airline-operations</a></span>
@@ -28,6 +32,20 @@ title: Igor Ponce
 {{% /index-list %}}
 
 <div id="iponce-index-grid" class="iponce-index-grid" data-index-view="grid">
+<section class="iponce-index-month" aria-labelledby="iponce-grid-2026-12">
+  <div class="iponce-index-month__header">
+    <h2 id="iponce-grid-2026-12">2026 - December</h2>
+    <span>1 post</span>
+  </div>
+  <div class="iponce-post-grid">
+<article class="iponce-post-card" title="What I learned while building a career in aviation: flight training, learning English, growing as a professional, and moving forward when the goal feels far away.">
+  <time class="iponce-post-card__date" datetime="2026-12-17">Dec 17, 2026</time>
+  <h3 class="iponce-post-card__title"><a class="iponce-post-card__title-link" href="/en/2026/12/17/how-to-build-an-international-pilot-career/">How to Build an International Pilot Career from Scratch</a></h3>
+  <p class="iponce-post-card__description">What I learned while building a career in aviation: flight training, learning English, growing as a professional, and moving forward when the goal feels far away.</p>
+  <span class="iponce-post-tags iponce-post-tags--card"><a class="iponce-tag-link" href="/en/tags/pilot-training/">#pilot-training</a><a class="iponce-tag-link" href="/en/tags/airline-career/">#airline-career</a><a class="iponce-tag-link" href="/en/tags/aviation/">#aviation</a></span>
+</article>
+  </div>
+</section>
 <section class="iponce-index-month" aria-labelledby="iponce-grid-2026-10">
   <div class="iponce-index-month__header">
     <h2 id="iponce-grid-2026-10">2026 - October</h2>
