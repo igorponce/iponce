@@ -13,6 +13,7 @@ title: Igor Ponce
 {{% index-list %}}
 ## 2026 - December
 
+- <a class="iponce-index-list__main-link" href="/en/2026/12/20/how-to-be-a-good-flight-instructor/" title="What I learned as a flight instructor about planning a briefing, when to step in, and how to use the debrief to find out why a student erred and how to help.">How to Be a Good Flight Instructor</a><span class="iponce-index-list__description">What I learned as a flight instructor about planning a briefing, when to step in, and how to use the debrief to find out why a student erred and how to help.</span><span class="iponce-post-tags iponce-post-tags--index-list"><a class="iponce-tag-link" href="/en/tags/pilot-training/">#pilot-training</a><a class="iponce-tag-link" href="/en/tags/flight-safety/">#flight-safety</a></span>
 - <a class="iponce-index-list__main-link" href="/en/2026/12/17/how-to-build-an-international-pilot-career/" title="What I learned while building a career in aviation: flight training, learning English, growing as a professional, and moving forward when the goal feels far away.">How to Build an International Pilot Career from Scratch</a><span class="iponce-index-list__description">What I learned while building a career in aviation: flight training, learning English, growing as a professional, and moving forward when the goal feels far away.</span><span class="iponce-post-tags iponce-post-tags--index-list"><a class="iponce-tag-link" href="/en/tags/pilot-training/">#pilot-training</a><a class="iponce-tag-link" href="/en/tags/airline-career/">#airline-career</a><a class="iponce-tag-link" href="/en/tags/aviation/">#aviation</a></span>
 
 ## 2026 - October
@@ -35,9 +36,15 @@ title: Igor Ponce
 <section class="iponce-index-month" aria-labelledby="iponce-grid-2026-12">
   <div class="iponce-index-month__header">
     <h2 id="iponce-grid-2026-12">2026 - December</h2>
-    <span>1 post</span>
+    <span>2 posts</span>
   </div>
   <div class="iponce-post-grid">
+<article class="iponce-post-card" title="What I learned as a flight instructor about planning a briefing, when to step in, and how to use the debrief to find out why a student erred and how to help.">
+  <time class="iponce-post-card__date" datetime="2026-12-20">Dec 20, 2026</time>
+  <h3 class="iponce-post-card__title"><a class="iponce-post-card__title-link" href="/en/2026/12/20/how-to-be-a-good-flight-instructor/">How to Be a Good Flight Instructor</a></h3>
+  <p class="iponce-post-card__description">What I learned as a flight instructor about planning a briefing, when to step in, and how to use the debrief to find out why a student erred and how to help.</p>
+  <span class="iponce-post-tags iponce-post-tags--card"><a class="iponce-tag-link" href="/en/tags/pilot-training/">#pilot-training</a><a class="iponce-tag-link" href="/en/tags/flight-safety/">#flight-safety</a></span>
+</article>
 <article class="iponce-post-card" title="What I learned while building a career in aviation: flight training, learning English, growing as a professional, and moving forward when the goal feels far away.">
   <time class="iponce-post-card__date" datetime="2026-12-17">Dec 17, 2026</time>
   <h3 class="iponce-post-card__title"><a class="iponce-post-card__title-link" href="/en/2026/12/17/how-to-build-an-international-pilot-career/">How to Build an International Pilot Career from Scratch</a></h3>

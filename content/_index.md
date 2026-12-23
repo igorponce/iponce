@@ -13,6 +13,7 @@ title: Igor Ponce
 {{% index-list %}}
 ## 2026 - Dezembro
 
+- <a class="iponce-index-list__main-link" href="/2026/12/20/como-ser-um-bom-instrutor-de-voo/" title="O que aprendi como instrutor de voo sobre preparar o briefing, saber quando intervir e usar o debriefing para entender por que o aluno errou e como ajudá-lo.">Como ser um bom instrutor de voo</a><span class="iponce-index-list__description">O que aprendi como instrutor de voo sobre preparar o briefing, saber quando intervir e usar o debriefing para entender por que o aluno errou e como ajudá-lo.</span><span class="iponce-post-tags iponce-post-tags--index-list"><a class="iponce-tag-link" href="/tags/formacao-de-pilotos/">#formacao-de-pilotos</a><a class="iponce-tag-link" href="/tags/seguranca-de-voo/">#seguranca-de-voo</a></span>
 - <a class="iponce-index-list__main-link" href="/2026/12/17/como-sair-do-zero-e-se-tornar-um-piloto-internacional/" title="O que aprendi ao construir uma carreira na aviação: formação, inglês, desenvolvimento profissional e como avançar quando o objetivo parece distante.">Como sair do zero e se tornar um piloto internacional</a><span class="iponce-index-list__description">O que aprendi ao construir uma carreira na aviação: formação, inglês, desenvolvimento profissional e como avançar quando o objetivo parece distante.</span><span class="iponce-post-tags iponce-post-tags--index-list"><a class="iponce-tag-link" href="/tags/formacao-de-pilotos/">#formacao-de-pilotos</a><a class="iponce-tag-link" href="/tags/carreira-de-piloto/">#carreira-de-piloto</a><a class="iponce-tag-link" href="/tags/aviacao/">#aviacao</a></span>
 
 ## 2026 - Outubro
@@ -35,9 +36,15 @@ title: Igor Ponce
 <section class="iponce-index-month" aria-labelledby="iponce-grid-2026-12">
   <div class="iponce-index-month__header">
     <h2 id="iponce-grid-2026-12">2026 - Dezembro</h2>
-    <span>1 post</span>
+    <span>2 posts</span>
   </div>
   <div class="iponce-post-grid">
+<article class="iponce-post-card" title="O que aprendi como instrutor de voo sobre preparar o briefing, saber quando intervir e usar o debriefing para entender por que o aluno errou e como ajudá-lo.">
+  <time class="iponce-post-card__date" datetime="2026-12-20">20/12/2026</time>
+  <h3 class="iponce-post-card__title"><a class="iponce-post-card__title-link" href="/2026/12/20/como-ser-um-bom-instrutor-de-voo/">Como ser um bom instrutor de voo</a></h3>
+  <p class="iponce-post-card__description">O que aprendi como instrutor de voo sobre preparar o briefing, saber quando intervir e usar o debriefing para entender por que o aluno errou e como ajudá-lo.</p>
+  <span class="iponce-post-tags iponce-post-tags--card"><a class="iponce-tag-link" href="/tags/formacao-de-pilotos/">#formacao-de-pilotos</a><a class="iponce-tag-link" href="/tags/seguranca-de-voo/">#seguranca-de-voo</a></span>
+</article>
 <article class="iponce-post-card" title="O que aprendi ao construir uma carreira na aviação: formação, inglês, desenvolvimento profissional e como avançar quando o objetivo parece distante.">
   <time class="iponce-post-card__date" datetime="2026-12-17">17/12/2026</time>
   <h3 class="iponce-post-card__title"><a class="iponce-post-card__title-link" href="/2026/12/17/como-sair-do-zero-e-se-tornar-um-piloto-internacional/">Como sair do zero e se tornar um piloto internacional</a></h3>
